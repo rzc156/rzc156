@@ -40,10 +40,10 @@
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 8 repositories
+                            Contributed to 9 repositories
                         </div>
                     </section>
                 </div>
@@ -71,12 +71,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="423.0124543450766" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="423.0124543450766" y="0" width="30.521463012478804" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="453.53391735755537" y="0" width="4.650380529046684" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="458.18429788660205" y="0" width="1.4330936730165642" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="459.6173915596186" y="0" width="0.22731442634420573" height="8" fill="#15dcdc"/>
-                    <rect mask="url(#languages-bar)" x="459.8447059859629" y="0" width="0.15529401403713064" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="433.13493453460376" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="433.13493453460376" y="0" width="22.127170910574225" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="455.26210544517795" y="0" width="3.423195101512377" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="458.68530054669037" y="0" width="1.0389511348369906" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="459.7242516815274" y="0" width="0.16438842062791803" height="8" fill="#15dcdc"/>
+                    <rect mask="url(#languages-bar)" x="459.8886401021553" y="0" width="0.11135989784471864" height="8" fill="#C1F12E"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -88,8 +88,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>751 kB</div>
-                                <div>91.96%</div>
+                                <div>1.06 MB</div>
+                                <div>94.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -100,8 +100,8 @@
                                 Shell
                             </div>
                             <small>
-                                <div>8.27 kB</div>
-                                <div>1.01%</div>
+                                <div>8.39 kB</div>
+                                <div>0.74%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -112,8 +112,8 @@
                                 VBScript
                             </div>
                             <small>
-                                <div>404 bytes</div>
-                                <div>0.05%</div>
+                                <div>403 bytes</div>
+                                <div>0.04%</div>
                             </small>
                         </div>
                     </section>
@@ -127,7 +127,7 @@
                             </div>
                             <small>
                                 <div>54.2 kB</div>
-                                <div>6.64%</div>
+                                <div>4.81%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -139,7 +139,7 @@
                             </div>
                             <small>
                                 <div>2.55 kB</div>
-                                <div>0.31%</div>
+                                <div>0.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -150,8 +150,8 @@
                                 Batchfile
                             </div>
                             <small>
-                                <div>276 bytes</div>
-                                <div>0.03%</div>
+                                <div>273 bytes</div>
+                                <div>0.02%</div>
                             </small>
                         </div>
                     </section>
